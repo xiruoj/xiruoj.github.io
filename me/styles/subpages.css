@@ -1,0 +1,153 @@
+/* Stylesheet for 'ME' Website Secondary Pages*/
+
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@900&display=swap');
+
+@font-face {
+  font-family: 'Ostrich Sans';
+  src: url(fonts/ostrich-sans-regular.woff);
+}
+
+@font-face {
+    font-family: 'TT2020D';
+        src: url('fonts/TT_D.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TT2020G';
+        src: url('fonts/TT_G.ttf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+
+img {
+  width: 100%;
+  height: auto;
+  margin-left: 0;
+}
+
+body {
+  background-color: whitesmoke;
+  color: rgb(59, 32, 20);
+}
+
+
+#journey, #interest {
+  font-family: 'Ostrich Sans', sans-serif;
+  font-size:10em;
+  font-weight: normal;
+  font-style: normal;
+  text-align: center;
+  margin-top: 320px;
+  margin-bottom: 400px;
+}
+
+h1, h3, p {
+  font-family: 'Alata', sans-serif;
+  font-size: 1.1em
+}
+
+#header {
+  font-family: 'TT2020D';
+  font-size:1.1em;
+  font-weight: normal;
+  font-style: normal;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+#footer {
+  font-family: 'TT2020G';
+  font-size: 1em;
+  font-weight: normal;
+  font-style: normal;
+  text-align: center;
+  color: rgb(59, 32, 20)
+}
+
+.heading, .description{
+  width: 65%;
+  margin: auto;
+  margin-bottom: 50px 
+}
+
+.heading {
+  text-decoration: underline;
+  text-decoration-color: rgb(255, 200, 229);
+}
+
+.description {
+  margin-bottom: 150px
+}
+
+.location img{
+  margin-bottom: 100px
+}
+
+#gallery {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: auto
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+}
+
+.item {
+    width: 47%;
+}
+
+.title {
+  font-family: 'Lora', 'Times New Roman', Times, serif;
+  font-size: 1.2em;
+}
+
+#bow {
+  fill: rgb(59, 32, 20);
+  display: block;
+  margin: auto;
+}
+
+#bow:hover {
+  fill: rgb(255, 200, 229);
+}
+
+#bow:active {
+  fill: rgb(59, 32, 20);
+}
+
+:link, a:visited {
+  color: black;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: white;
+  background-color: rgb(59, 32, 20);
+  text-decoration: none;
+}
+
+a:active {
+  text-decoration: none;
+}
+
+#header a, #footer a{
+  text-decoration: none;
+  color: rgb(59, 32, 20);
+}
+
+#header a:hover, #footer a:hover{
+  color: white;
+  background-color: rgb(59, 32, 20);
+}
+
